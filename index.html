@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Za Shop | Fresh Pizza Delivered</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="#home" class="logo">Za Shop<span>.</span></a>
+
+        <nav class="main-nav">
+            <a href="#home">Home</a>
+            <a href="#past-orders">Past Orders</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME SCREEN -->
+        <section class="screen home-screen" id="home">
+            <div class="home-content">
+                <div class="home-text">
+                    <p class="eyebrow">FRESH OUT OF THE OVEN</p>
+                    <h1>Welcome to Za Shop!</h1>
+                    <h2>Let's make your pizza!</h2>
+                    <p>
+                        Craving something delicious? Choose your favourite
+                        pizza and we'll take care of the rest.
+                    </p>
+
+                    <div class="home-buttons">
+                        <a href="#choose-pizza" class="btn btn-primary">Order</a>
+                        <a href="#past-orders" class="btn btn-secondary">View Past Orders</a>
+                    </div>
+                </div>
+
+                <div class="home-image">
+                    <img src="assets/Golden Cheese Pizza Delight.png"
+                         alt="A delicious cartoon-style cheese pizza">
+                </div>
+            </div>
+        </section>
+
+        <!-- CHOOSE YOUR PIZZA SCREEN -->
+        <section class="screen" id="choose-pizza">
+            <div class="section-heading">
+                <p class="eyebrow">STEP 1</p>
+                <h1>Choose Your Pizza</h1>
+                <p>Pick the pizza that sounds best to you!</p>
+            </div>
+
+            <div class="pizza-options">
+
+                <article class="pizza-card">
+                    <img src="assets/Golden Cheese Pizza Delight.png"
+                         alt="Cartoon-style cheese pizza">
+                    <h2>Cheese Pizza</h2>
+                    <p>Classic, cheesy and always a good choice.</p>
+                    <a href="#cooking-options" class="btn btn-primary">
+                        Select Pizza
+                    </a>
+                </article>
+
+                <article class="pizza-card">
+                    <img src="assets/Cartoon Pepperoni Pizza Delight.png"
+                         alt="Cartoon-style pepperoni pizza">
+                    <h2>Pepperoni Pizza</h2>
+                    <p>A classic favourite topped with pepperoni.</p>
+                    <a href="#cooking-options" class="btn btn-primary">
+                        Select Pizza
+                    </a>
+                </article>
+
+                <article class="pizza-card">
+                    <img src="assets/Golden Cheese Pizza Delight.png"
+                         alt="Cartoon-style veggie pizza">
+                    <h2>Veggie Pizza</h2>
+                    <p>A delicious option for vegetable lovers.</p>
+                    <a href="#cooking-options" class="btn btn-primary">
+                        Select Pizza
+                    </a>
+                </article>
+
+            </div>
+
+            <div class="bottom-navigation">
+                <a href="#home" class="btn btn-secondary">Back</a>
+            </div>
+        </section>
+
+        <!-- COOKING OPTIONS SCREEN -->
+        <section class="screen" id="cooking-options">
+            <div class="section-heading">
+                <p class="eyebrow">STEP 2</p>
+                <h1>Cooking Options</h1>
+                <p>How would you like your pizza cooked?</p>
+            </div>
+
+            <div class="cooking-content">
+                <div class="oven-image">
+                    <img src="assets/Golden Cheese Pizza Delight.png"
+                         alt="Pizza ready to be cooked">
+                </div>
+
+                <div class="cooking-choices">
+                    <a href="#cooking-progress" class="btn btn-primary">
+                        Lightly Done
+                    </a>
+
+                    <a href="#cooking-progress" class="btn btn-primary">
+                        Normal
+                    </a>
+
+                    <a href="#cooking-progress" class="btn btn-primary">
+                        Well Done
+                    </a>
+                </div>
+            </div>
+
+            <div class="bottom-navigation">
+                <a href="#choose-pizza" class="btn btn-secondary">Back</a>
+            </div>
+        </section>
+
+        <!-- COOKING PROGRESS SCREEN -->
+        <section class="screen" id="cooking-progress">
+            <div class="section-heading">
+                <p class="eyebrow">STEP 3</p>
+                <h1>Your Pizza Is Cooking!</h1>
+                <p>Good things take a little time.</p>
+            </div>
+
+            <div class="cooking-animation">
+                <img src="assets/Golden Cheese Pizza Delight.png"
+                     alt="Pizza being prepared in the oven">
+            </div>
+
+            <p class="status-message">Your pizza is cooking!</p>
+
+            <div class="bottom-navigation">
+                <a href="#set-destination" class="btn btn-primary">Next</a>
+            </div>
+        </section>
+
+        <!-- DELIVERY FORM SCREEN -->
+        <section class="screen" id="set-destination">
+            <div class="section-heading">
+                <p class="eyebrow">STEP 4</p>
+                <h1>Set Destination</h1>
+                <p>Where should we bring your pizza?</p>
+            </div>
+
+            <form class="delivery-form" action="#order-received">
+
+                <div class="form-group">
+                    <label for="customer-name">Full Name</label>
+                    <input type="text" id="customer-name"
+                           name="customer-name" placeholder="Your full name"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Delivery Address</label>
+                    <input type="text" id="address" name="address"
+                           placeholder="Enter your street address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="10-digit phone number"
+                           pattern="[0-9]{10}" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="example@email.com" required>
+                </div>
+
+                <p class="form-error" role="alert">
+                    Please fill out all required fields correctly.
+                </p>
+
+                <button type="submit" class="btn btn-primary">
+                    Submit Order
+                </button>
+            </form>
+
+            <div class="bottom-navigation">
+                <a href="#cooking-progress" class="btn btn-secondary">Back</a>
+            </div>
+        </section>
+
+        <!-- ORDER RECEIVED SCREEN -->
+        <section class="screen confirmation-screen" id="order-received">
+            <div class="section-heading">
+                <p class="eyebrow">ORDER COMPLETE</p>
+                <h1>Thank You for Your Order!</h1>
+                <p>We appreciate you choosing Za Shop.</p>
+            </div>
+
+            <div class="confirmation-image">
+                <img src="assets/Golden Cheese Pizza Delight.png"
+                     alt="Your freshly prepared pizza">
+            </div>
+
+            <h2>Your pizza is on its way!</h2>
+            <p class="delivery-time">
+                Pizza will take 20–30 minutes to make and deliver.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#home" class="btn btn-primary">Order Another Pizza</a>
+                <a href="#past-orders" class="btn btn-secondary">
+                    View Past Orders
+                </a>
+            </div>
+        </section>
+
+        <!-- PAST ORDERS EMPTY SCREEN -->
+        <section class="screen" id="past-orders">
+            <div class="section-heading">
+                <p class="eyebrow">YOUR ORDER HISTORY</p>
+                <h1>Your Past Orders</h1>
+                <p>All your previous Za Shop orders in one place.</p>
+            </div>
+
+            <div class="empty-orders">
+                <h2>No Past Orders Yet!</h2>
+                <p>Looks like you haven't ordered anything yet.</p>
+                <a href="#choose-pizza" class="btn btn-primary">
+                    Order a Pizza
+                </a>
+            </div>
+
+            <div class="bottom-navigation">
+                <a href="#home" class="btn btn-secondary">Back to Home</a>
+            </div>
+        </section>
+
+        <!-- PAST ORDERS POPULATED STATE -->
+        <section class="screen" id="past-orders-filled">
+            <div class="section-heading">
+                <p class="eyebrow">YOUR ORDER HISTORY</p>
+                <h1>Your Past Orders</h1>
+                <p>Here are the pizzas you've ordered before.</p>
+            </div>
+
+            <div class="past-order-list">
+
+                <article class="past-order-card">
+                    <img src="assets/Cartoon Pepperoni Pizza Delight.png"
+                         alt="Previously ordered pepperoni pizza">
+
+                    <div class="past-order-info">
+                        <h2>Pepperoni Pizza</h2>
+                        <p>Cooking preference: Normal</p>
+                        <p>Date: Example order</p>
+                    </div>
+
+                    <div class="order-actions">
+                        <a href="#reorder-confirmation"
+                           class="btn btn-primary">Reorder</a>
+                        <a href="#delete-confirmation"
+                           class="btn btn-danger">Delete</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="past-order-footer">
+                <a href="#clear-all-confirmation" class="btn btn-danger">
+                    Clear All Orders
+                </a>
+                <a href="#choose-pizza" class="btn btn-primary">
+                    Order a Pizza
+                </a>
+            </div>
+        </section>
+
+        <!-- DELETE CONFIRMATION SCREEN -->
+        <section class="screen message-screen" id="delete-confirmation">
+            <h1>Delete This Order?</h1>
+            <p>Are you sure you want to delete this order?</p>
+
+            <div class="home-buttons">
+                <a href="#order-deleted" class="btn btn-danger">Yes, Delete</a>
+                <a href="#past-orders-filled" class="btn btn-secondary">Cancel</a>
+            </div>
+        </section>
+
+        <!-- ORDER DELETED SCREEN -->
+        <section class="screen message-screen" id="order-deleted">
+            <h1>Order Deleted Successfully!</h1>
+            <p>Your selected order has been removed from your history.</p>
+            <a href="#past-orders" class="btn btn-primary">Back to Past Orders</a>
+        </section>
+
+        <!-- REORDER CONFIRMATION SCREEN -->
+        <section class="screen message-screen" id="reorder-confirmation">
+            <h1>Your Previous Pizza Has Been Selected!</h1>
+            <p>We'll use the same pizza flavour and cooking preference.</p>
+            <div class="home-buttons">
+                <a href="#set-destination" class="btn btn-primary">Continue</a>
+                <a href="#past-orders-filled" class="btn btn-secondary">Cancel</a>
+            </div>
+        </section>
+
+        <!-- CLEAR ALL CONFIRMATION SCREEN -->
+        <section class="screen message-screen" id="clear-all-confirmation">
+            <h1>Clear All Orders?</h1>
+            <p>Are you sure you want to remove all your past orders?</p>
+            <div class="home-buttons">
+                <a href="#past-orders" class="btn btn-danger">Yes, Clear All</a>
+                <a href="#past-orders-filled" class="btn btn-secondary">Cancel</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>Za Shop &copy; 2026. Made for pizza lovers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
